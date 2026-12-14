@@ -1,0 +1,23 @@
+SITE ODL AGRO – COMO PUBLICAR
+
+Arquivos:
+- index.html: página principal.
+- sobre.html: página institucional.
+- politica-de-privacidade.html: política de privacidade.
+- termos-de-uso.html: termos de uso.
+- styles.css: estilos personalizados.
+- assets/: imagens enviadas pelo cliente.
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+
+Como publicar:
+Envie todos os arquivos e a pasta assets mantendo a mesma estrutura para a hospedagem do seu domínio.
+
+Observações importantes:
+- O anúncio enviado informa R$ 2.500,00 e parcelamento em até 12x sem juros. O site apresenta esses dados como informação a confirmar, pois preço e condições podem mudar.
+- Antes de anunciar no Google Ads, confirme que preço, disponibilidade, versões, formas de pagamento, entrega, garantia e identidade comercial estão corretos e consistentes com a página de destino.
+- Revise a Política de Privacidade para incluir exatamente as ferramentas instaladas (por exemplo, Google Analytics, Google Ads/remarketing, pixels, formulários e cookies). Não declare ferramentas que não utiliza.
+- As páginas legais são modelos iniciais e devem ser revisadas conforme a operação real e, se possível, por profissional jurídico.
+- Bootstrap e Bootstrap Icons são carregados por CDN; a hospedagem precisa permitir acesso à internet para carregar esses recursos.
